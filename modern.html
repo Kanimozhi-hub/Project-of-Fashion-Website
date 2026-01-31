@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHION WEBSITE</title>
+    <link rel="stylesheet" href="css/fashion.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Dokdo&family=Inika:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Signature&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poetsen+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Flex Layout */
+        .container {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            background: #f2f2f2;
+            padding: 20px;
+            height: 100vh;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 20px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            padding: 12px;
+            margin-bottom: 8px;
+            background: #ddd;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .sidebar ul li:hover,
+        .sidebar ul li.active {
+            background: #333;
+            color: white;
+        }
+
+        /* Gallery */
+        .gallery {
+            flex: 1;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .image-box {
+            width: 220px;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-logo">
+            <h1>Fashion World</h1>
+        </div>
+
+        <div class="nav-container">
+            <div class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="category.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-cart">
+                <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+
+            <div class="nav-login">
+                <i class="fa-regular fa-circle-user login-icon" id="openLogin"></i>
+
+            </div>
+            <!-- Popup Background -->
+            <div class="icon-container" id="popupicon">
+                <div class="popupicon-box">
+
+                    <!-- Close Icon -->
+                    <i class="fa-solid fa-xmark close-icon" id="closeLogin"></i>
+
+                    <h1>Welcome</h1>
+                    <h3>Luxury Fashion World</h3>
+                    <br>
+                    <p>Please Enter Your Moblie Number</p>
+                    <div class="call-icon">
+                        <div><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <p class="call-para">+91 | <span style="padding-left: 20px;">Mobile number</span></p>
+                        </div>
+                    </div>
+
+                    <h4>Use E-Mail</h4>
+                    <p class="captcha">This site is Protexted by reCAPTCHA and the Google privacy Policy and Terms of
+                        Service apply. On Clicking Continue, I agree to Terms of Service & privacy Policy
+                    </p>
+                    <br><br>
+                    <button class="continuebtn">Continue</button>
+                </div>
+            </div>
+
+            <div class="logincontent">
+                <p class="login-text" id="textLogin">Login</p>
+
+            </div>
+            <!-- Popup Background -->
+            <div class="popuptext-container" id="popuptext">
+                <div class="popuptext-box">
+
+                    <!-- Close Icon -->
+                    <i class="fa-solid fa-xmark closetext-icon" id="closetextLogin"></i>
+
+                    <h1>LOGIN</h1>
+                    <p>How to I started lorem ipsum dolor At?</p>
+                    <div class="box-user">
+                        <div class="boxuser-icon">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                        <div class="boxuser-icon">
+                            <p>Username</p>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="box-user">
+                        <div class="boxuser-icon">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+                        <div class="boxuser-icon">
+                            <p>password</p>
+                        </div>
+                    </div>
+                    <br>
+                    <button class="loginbtn">Login</button>
+                    <br><br><br>
+                    <p>or</p>
+                    <br>
+                    <div class="google-container">
+                        <div class="google-img">
+                            <img src="images/Fashion Website/images/ggole img.png" alt="google">
+                        </div>
+                        <div class="google-img">
+                            <p>Continue With google</p>
+                        </div>
+                    </div>
+
+                    <div class="google-container">
+                        <div class="google-img">
+                            <i class="fa-brands fa-apple"></i>
+                        </div>
+                        <div class="google-img">
+                            <p>Continue With Apple</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+        </div>
+    </header>
+
+    <br>
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Fashion</h3>
+            <ul>
+                <li class="active" onclick="filterItems('all', this)">All</li>
+                <li onclick="filterItems('men', this)">Men</li>
+                <li onclick="filterItems('women', this)">Women</li>
+                <li onclick="filterItems('kids', this)">Kids</li>
+            </ul>
+        </div>
+
+        <!-- Gallery -->
+        <div class="gallery">
+
+            <!-- Men Images -->
+            <div class="image-box men">
+                <img src="images/men1.jpg" alt="Men Dress">
+            </div>
+
+            <div class="image-box men">
+                <img src="images/men2.jpg" alt="Men Dress">
+            </div>
+
+            <!-- Women Images -->
+            <div class="image-box women">
+                <img src="images/women1.jpg" alt="Women Dress">
+            </div>
+
+            <div class="image-box women">
+                <img src="images/women2.jpg" alt="Women Dress">
+            </div>
+
+            <!-- Kids Images -->
+            <div class="image-box kids">
+                <img src="images/kids1.jpg" alt="Kids Dress">
+            </div>
+
+            <div class="image-box kids">
+                <img src="images/kids2.jpg" alt="Kids Dress">
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function filterItems(category, element) {
+
+            let items = document.querySelectorAll(".image-box");
+            let buttons = document.querySelectorAll(".sidebar ul li");
+
+            // Remove active class from all buttons
+            buttons.forEach(btn => btn.classList.remove("active"));
+
+            // Add active class to clicked button
+            element.classList.add("active");
+
+            // Show / Hide images
+            items.forEach(item => {
+                if (category === "all") {
+                    item.style.display = "block";
+                } else {
+                    if (item.classList.contains(category)) {
+                        item.style.display = "block";
+                    } else {
+                        item.style.display = "none";
+                    }
+                }
+            });
+        }
+
+    </script>
+</body>
+
+</html>
